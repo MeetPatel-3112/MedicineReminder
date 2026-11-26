@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Night Mode Palette -->
+    <color name="primary_color">#818CF8</color>        <!-- Soft Indigo -->
+    <color name="primary_dark">#6366F1</color>         <!-- Vibrant Indigo -->
+    <color name="primary_light">#A5B4FC</color>        <!-- Light Indigo -->
+
+    <color name="accent_color">#FBBF24</color>         <!-- Softer Amber -->
+    <color name="accent_dark">#F59E0B</color>          <!-- Deep Amber -->
+
+    <!-- Backgrounds (Dark Mode) -->
+    <color name="background_color">#121212</color>     <!-- True AMOLED Black -->
+    <color name="surface_color">#1E1E1E</color>        <!-- Slightly lighter for cards -->
+
+    <!-- Status Colors -->
+    <color name="error_color">#EF4444</color>
+    <color name="success_color">#10B981</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#F5F5F5</color>         <!-- Off-white -->
+    <color name="text_secondary">#9CA3AF</color>       <!-- Gray-blue -->
+    <color name="text_hint">#6B7280</color>            <!-- Muted hint -->
+
+    <!-- Buttons / Borders -->
+    <color name="button_secondary">#2D2D2D</color>     <!-- Dark gray -->
+    <color name="divider_color">#3A3A3A</color>        <!-- Subtle line -->
+</resources>
